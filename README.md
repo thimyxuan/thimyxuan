@@ -88,11 +88,6 @@ I love coding in Python and telling stories about data.
 ### My last repo:
 ![](https://github-contributor-stats.vercel.app/api?username=thimyxuan&limit=5&theme=juicyfresh&combine_all_yearly_contributions=true)
 
-### Github trophies:
-<p align="left"> 
- <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=thimyxuan&theme=default" alt="thimyxuan" /></a> 
-</p>
-
 <br>
 <div align="center">
  <img src="https://github.com/thimyxuan/personal-dropbox/blob/main/stars.png" alt="stars sticker" width="144"/>
